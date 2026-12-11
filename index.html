@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>AI Image-to-3D, Mesh Conversion & Printable STL Workflow Guide (2026)</title>
+  <meta name="description" content="Open CC BY 4.0 field guide for 3D printing makers, indie game artists, and CAD hobbyists combining browser AI 3D generators, JPG-to-GLB converters, and open-source slicers/mesh repair tools.">
+  <style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.68; max-width: 900px; margin: 2.2rem auto; padding: 0 1.4rem; color: #18202c; }
+h1 { font-size: 1.95rem; line-height: 1.25; margin-bottom: 0.6rem; color: #0f172a; }
+h2 { font-size: 1.32rem; margin-top: 2rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.35rem; color: #1e293b; }
+p.lead { font-size: 1.05rem; color: #334155; background: #f8fafc; padding: 0.9rem 1.1rem; border-left: 4px solid #2563eb; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 1.1rem 0; font-size: 0.94rem; }
+th, td { border: 1px solid #cbd5e1; padding: 0.58rem 0.72rem; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; font-weight: 600; }
+a { color: #1d4ed8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.meta { font-size: 0.88rem; color: #64748b; margin-top: 2.4rem; border-top: 1px solid #e2e8f0; padding-top: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1>AI Image-to-3D, Mesh Conversion &amp; Printable STL Workflow Guide (2026)</h1>
+<p class="lead">An open <strong>CC BY 4.0</strong> reference handbook for FDM/resin 3D printing makers, indie game developers, and tabletop miniature creators pairing browser-based AI mesh generation with open-source 3D repair and slicing pipelines.</p>
+
+<h2>1. End-to-End Image-to-3D &amp; Printable Mesh Matrix</h2>
+<table>
+  <thead><tr><th>Workflow Stage</th><th>Browser AI Utility</th><th>Open-Source Companion</th></tr></thead>
+  <tbody>
+    <tr><td>Single-Photo to Printable STL / OBJ / GLB</td><td><a href="https://modelfy.art/">Modelfy 3D Generator</a> (<a href="https://modelfy.art/es">ES</a> · <a href="https://modelfy.art/ko">KO</a>)</td><td><a href="https://www.prusa3d.com/page/prusaslicer_424/">PrusaSlicer</a> / <a href="https://github.com/SoftFever/OrcaSlicer">OrcaSlicer</a></td></tr>
+    <tr><td>Direct JPG Photo to GLB Mesh Conversion</td><td><a href="https://modelfy.art/3d-tools/file-converter/jpg/to/glb">Modelfy JPG-to-GLB Converter</a></td><td><a href="https://www.blender.org/">Blender</a></td></tr>
+    <tr><td>High-Resolution Sparse-Voxel 3D Reconstruction</td><td><a href="https://sparc3d.art/">Sparc3D Web Studio</a> (<a href="https://sparc3d.art/es">ES</a> · <a href="https://sparc3d.art/ko">KO</a> · <a href="https://sparc3d.art/fr">FR</a>)</td><td><a href="https://www.meshlab.net/">MeshLab</a></td></tr>
+    <tr><td>Object Segmentation &amp; 3D Asset Extraction</td><td><a href="https://sam-3d.com/">SAM 3D Interactive Workspace</a></td><td><a href="https://www.freecad.org/">FreeCAD</a></td></tr>
+  </tbody>
+</table>
+
+<h2>2. Pre-Print Mesh Hygiene Checklist (Watertight STL)</h2>
+<ul>
+  <li><strong>Clean reference lighting:</strong> Use even, front-lit reference photos with clear silhouette separation before running <a href="https://modelfy.art/">Modelfy</a> or <a href="https://sparc3d.art/">Sparc3D</a>.</li>
+  <li><strong>Format bridge:</strong> Export GLB via <a href="https://modelfy.art/3d-tools/file-converter/jpg/to/glb">JPG-to-GLB</a> when importing textured props into <a href="https://godotengine.org/">Godot</a> or <a href="https://www.blender.org/">Blender</a>; export STL when heading straight to a slicer.</li>
+  <li><strong>Manifold verification:</strong> Run non-manifold edge repair in <a href="https://www.meshlab.net/">MeshLab</a> or OrcaSlicer's built-in Fix Model pass, verify minimum wall thickness (&ge; 1.2 mm for FDM, &ge; 0.8 mm for resin), and hollow large models with drain holes.</li>
+</ul>
+
+<h2>3. Multilingual Maker Resources</h2>
+<p>Spanish, Korean, and French maker communities can access localized browser interfaces directly without desktop GPU installs: <a href="https://modelfy.art/es">Modelfy Español</a>, <a href="https://modelfy.art/ko">Modelfy 한국어</a>, <a href="https://sparc3d.art/es">Sparc3D Español</a>, <a href="https://sparc3d.art/ko">Sparc3D 한국어</a>, and <a href="https://sparc3d.art/fr">Sparc3D Français</a>.</p>
+
+<div class="meta">License: CC BY 4.0 · Download archival PDF: <a href="./AI_3D_Modeling_STL_GLB_Printing_Workflow_Guide_2026.pdf">AI_3D_Modeling_STL_GLB_Printing_Workflow_Guide_2026.pdf</a></div>
+
+</body>
+</html>
